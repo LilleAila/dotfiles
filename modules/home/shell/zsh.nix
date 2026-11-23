@@ -73,6 +73,24 @@
                 command git "$@"
               fi
             }
+
+            # very janky function that runs and detaches a process, while respecting aliases
+            detach() {
+              if [ "$#" -eq 0 ]; then
+                echo "Usage: detach <command> [args...]" >&2
+                return 1
+              fi
+
+              local cmd_name="$1"
+              shift
+
+              if [[ -n "''${aliases[$cmd_name]}" ]]; then
+                eval "nohup ''${aliases[$cmd_name]} ''${(q)@} < /dev/null > /dev/null 2>&1 &"
+              else
+                nohup "$cmd_name" "$@" < /dev/null > /dev/null 2>&1 &
+              fi
+              disown 2>/dev/null || true
+            }
           '';
         };
       };
