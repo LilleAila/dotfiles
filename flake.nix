@@ -5,9 +5,7 @@
 
   inputs = {
     # === Important stuff ===
-    # nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs.url = "github:nixos/nixpkgs/127348b2d8e3da5783348a0443c0e1e61e65e5fe"; # FIXME: Temp pinned for libdisplay-info_0_2, see https://github.com/sodiboo/niri-flake/issues/1851
-    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable"; # See above
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-24.11";
 
     flake-parts = {
@@ -55,7 +53,10 @@
     };
 
     niri = {
-      url = "github:sodiboo/niri-flake";
+      # The original one seems out of date?
+      # TODO probably just use the official niri repo
+      # url = "github:sodiboo/niri-flake";
+      url = "github:epireyn/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

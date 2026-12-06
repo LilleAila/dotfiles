@@ -32,20 +32,10 @@
     let
       cfg = config.settings.music;
 
-      # Temp due to libdisplay-info version issues
-      pkgs' = import inputs.nixpkgs-unstable {
-        inherit (pkgs.stdenv.hostPlatform) system;
-        config.allowUnfreePredicate =
-          pkg:
-          builtins.elem (lib.getName pkg) [
-            "pianoteq-standard"
-          ];
-      };
-
       # Wrapped to run with `pw-jack`, which makes JACK output work properly through the pipewire compatibility layer
       pianoteq-jack =
         let
-          pianoteq = pkgs'.pianoteq.standard_9;
+          pianoteq = pkgs.pianoteq.standard_9;
         in
         pkgs.symlinkJoin {
           name = "pianoteq-wrapped-${pianoteq.version}";

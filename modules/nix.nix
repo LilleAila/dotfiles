@@ -82,7 +82,7 @@ in
 
         systemd.tmpfiles.rules = [ "L+ /etc/nixpkgs/channels/nixpkgs - - - - ${pkgs.path}" ];
 
-        programs.command-not-found.enable = true;
+        # programs.command-not-found.enable = true;
       };
     };
 
