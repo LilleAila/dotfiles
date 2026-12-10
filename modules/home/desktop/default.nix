@@ -52,7 +52,7 @@
             bambu-studio
             freecad-wayland
             openscad
-            # blender
+            blender
             tigervnc
             qalculate-gtk
             wl-clipboard
