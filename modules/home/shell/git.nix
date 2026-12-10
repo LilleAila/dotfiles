@@ -44,6 +44,7 @@
           ignores = [
             ".direnv"
             "result"
+            ".aider"
           ];
         };
 
