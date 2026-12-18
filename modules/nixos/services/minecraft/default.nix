@@ -81,7 +81,7 @@
               # };
 
               minecraft2 = {
-                enable = true;
+                enable = false;
 
                 package = pkgs.minecraftServers.fabric-26_3.override {
                   jre_headless = pkgs.jdk25_headless;
@@ -181,6 +181,52 @@
                   server-port = 25565;
                   # Proxy broken, bypassing instead
                   # server-port = 30002;
+                  # online-mode = false;
+                  # server-ip = "127.0.0.1";
+                };
+              };
+
+              create2 = {
+                # NOTE: imperative changes done in /srv/minecraft/create2/config:
+                # Disable creeper, enderman and ghast in moremobgriefingoptions-server.toml
+                # Disable attempt_udp_networking in sable-common.toml
+                enable = true;
+                package = pkgs.neoforgeServers.neoforge-1_21_1;
+
+                jvmOpts = "-Xms6144M -Xmx8192M";
+
+                symlinks.mods = import ./create2/_mods.nix pkgs;
+
+                files = {
+                  "config/proxy-compatible-forge.toml".value = {
+                    forwarding.secret = secrets.forwarding-secret;
+                  };
+
+                  "config/voicechat/voicechat-server.properties".value = {
+                    port = 24454;
+                  };
+                };
+
+                inherit (secrets.create2) whitelist operators;
+
+                serverProperties = {
+                  # https://minecraft.wiki/w/Server.properties
+                  gamemode = "survival";
+                  difficulty = "hard";
+                  motd = "Create server 2";
+                  white-list = true;
+                  view-distance = 12;
+                  level-seed = "7655358673503192722";
+                  spawn-protection = 0;
+
+                  enable-rcon = true;
+                  "rcon.password" = secrets.rcon-password;
+                  "rcon.port" = 25575;
+
+                  # Proxy broken, bypassing instead
+                  server-port = 25565;
+                  # To use with proxy:
+                  # server-port = 3001;
                   # online-mode = false;
                   # server-ip = "127.0.0.1";
                 };

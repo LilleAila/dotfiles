@@ -4,7 +4,8 @@ let
 in
 pkgs.linkFarmFromDrvs "mods" (
   builtins.attrValues {
-    # Modrinth mods (generated from mods.csv using generate.py)
+    # ==== Modrinth mods ====
+    # (generated from mods.csv using generate.py)
     "Aeronautics: simulated copycats" = fetchurl {
       url = "https://cdn.modrinth.com/data/NYBH9vVY/versions/6zbD44Qe/sim_copycats-1.3.2.jar";
       sha512 = "ee11cfd6f3616effd4dc2ec5c5cb3532e4f5155eb0684c07976ca11bfc673e7844b3834360d389db74e225cff4934f5ab0bb550f09adcfb39726e98ce889689c";
@@ -638,6 +639,73 @@ pkgs.linkFarmFromDrvs "mods" (
     "YUNG's API" = fetchurl {
       url = "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar";
       sha512 = "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967";
+    };
+
+    # ==== Curseforce mods ====
+    "Biomes O Plenty: Chipped" = fetchurl {
+      name = "chips_o_plenty-1.0.1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1607966/files/8453159/download";
+      sha256 = "1p48imvdch1hj6haxqlyr5xkk25zaf6z6amf5zv3ldasafs02sdg";
+    };
+
+    "Configured" = fetchurl {
+      name = "configured-neoforge-1.21.1-2.6.3.jar";
+      url = "https://www.curseforge.com/api/v1/mods/457570/files/7276577/download";
+      sha256 = "059a51wsbq15v95mnkgq7y7x59xq3ifyplc4naypqj5m0hkgs7s2";
+    };
+
+    "Create Extra Recipes" = fetchurl {
+      name = "extra_create_recipes_1.21.1_v1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1266786/files/7370449/download";
+      sha256 = "08ragvqil1fw8bv23yv8zqn77z4n51y467pjs8ck7y5ysdbh5cj0";
+    };
+
+    "Create:  Chipped" = fetchurl {
+      name = "create_chipped-1.2.0-neoforge-1.21.1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1321045/files/7985040/download";
+      sha256 = "1i0cpmf604qs6mwp6im1ral55ba6kbjvn0mziy0bp2mkk3732i23";
+    };
+
+    "Create: High Seas" = fetchurl {
+      name = "highseas-0.2.2.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1539377/files/8741659/download";
+      sha256 = "0qvnr8w4nfyk5bwmsbvcbxnw2450dzhls14n3q14flxf7dq89h41";
+    };
+
+    "Create: Shimmer" = fetchurl {
+      name = "create-shimmer-1.3.1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1289504/files/8640618/download";
+      sna256 = "147rsigr1anwjg24r78cln51hdn1pm1cr3dlwy16i6gavqfms850";
+    };
+
+    "One To One Nether Travel" = fetchurl {
+      name = "onetoonenethertravel-0.1.0.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1235340/files/6383951/download";
+      sha256 = "1lmif3lbz3782swnb4mxldm5ia60w0l2y1ccnnizlxm0ppp6r44w";
+    };
+
+    "Steam 'n' Rails Neoforge" = fetchurl {
+      name = "railways-0.2.1+neoforge-mc1.21.1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1414670/files/8243336/download";
+      sha256 = "051r342hb81y9pd1rv83i302ykjppgw6gzhd2cdfslh33f5nqqxp";
+    };
+
+    "The Twilight Forest" = fetchurl {
+      name = "twilightforest-1.21.1-4.8.3345-universal.jar";
+      url = "https://www.curseforge.com/api/v1/mods/227639/files/7797302/download";
+      sha256 = "0ddskayn4ic97ishshpf2r0b3saarf7ksfy3ld9ry3r121ns2ga9";
+    };
+
+    "Titam Library" = fetchurl {
+      name = "titamlib-neoforge-1.21.1-1.0.4.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1862541/files/10400882/download";
+      sha256 = "0y41jgqmwab3c3di494xdwq3j8f81fg453b0fkmhfxziyf9n3506";
+    };
+
+    "Underground Villages, Stoneholm (Fabric/Forge/NeoForge)" = fetchurl {
+      name = "underground_village-neoforge-3.1.2-1.21.1.jar";
+      url = "https://www.curseforge.com/api/v1/mods/1123746/files/9838844/download";
+      sha256 = "0r6gxp7lzg7mnh0gz2qr4w3bbg6i5piiy9a6aj3cvqw9l7a9i3vg";
     };
   }
 )
