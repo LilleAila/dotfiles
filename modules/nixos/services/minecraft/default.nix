@@ -188,8 +188,9 @@
 
               create2 = {
                 # NOTE: imperative changes done in /srv/minecraft/create2/config:
-                # Disable creeper, enderman and ghast in moremobgriefingoptions-server.toml
-                # Disable attempt_udp_networking in sable-common.toml
+                # - Disable creeper, enderman and ghast in moremobgriefingoptions-server.toml
+                # - Disable attempt_udp_networking in sable-common.toml
+                # - Tweak recipe options in reliable recipes and reliable remover
                 enable = true;
                 package = pkgs.neoforgeServers.neoforge-1_21_1;
 

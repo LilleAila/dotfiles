@@ -39,6 +39,11 @@
         # };
       };
 
+      nixpkgs.config.permittedInsecurePackages = [
+        "olm-3.2.16"
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
+      ];
+
       services.caddy.virtualHosts."jellyfin.olai.dev".extraConfig = ''
         reverse_proxy http://127.0.0.1:8096
       '';

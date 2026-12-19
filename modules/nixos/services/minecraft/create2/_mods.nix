@@ -87,8 +87,8 @@ pkgs.linkFarmFromDrvs "mods" (
     };
 
     "Chipped" = fetchurl {
-      url = "https://cdn.modrinth.com/data/BAscRYKm/versions/vGbUcv5A/chipped-neoforge-1.21.1-4.0.1.jar";
-      sha512 = "7bff5d17ca20a287ae8d7f4bbe61ac9bb063f97bb0a15a35cffb1c71575f5a9c95e4a718f6afe5d2194028d183f675e0f8ff6d47e55dbfc178c77772f5f97517";
+      url = "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar";
+      sha512 = "f3083b01267e7c674c4b42f45a317c93ee7723443cba2051fe5bc593638b533b0fe90699e2101661c934dff458eab693cce4e188533bfe977778c249563a2fa5";
     };
 
     "Citadel (Unofficial Port)" = fetchurl {
@@ -577,8 +577,9 @@ pkgs.linkFarmFromDrvs "mods" (
     };
 
     "Sophisticated Core" = fetchurl {
-      url = "https://cdn.modrinth.com/data/nmoqTijg/versions/9e7VbbdS/sophisticatedcore-1.21.1-1.5.39.2489.jar";
-      sha512 = "eb11155bbebd1e84957ccd3207ab54a0f9c47f09796bd8fdcc23aeaa16def26661c070e30846bb9eae752e08c0ee510eb2cd4c790bf2e4575212907fef9cde1d";
+      # Incorrect version in csv
+      url = "https://cdn.modrinth.com/data/nmoqTijg/versions/MeaGiakb/sophisticatedcore-1.21.1-1.5.51.2541.jar";
+      sha512 = "e12b8815b7f29e917c13556f8a8aad852cbb9512463ae7c2ac5171bce8d41935c76a39d4531a67c8ee12ba469c2b4f219343b2363f166cf24540ef97b20d4d26";
     };
 
     "Structurify - Structure Control" = fetchurl {
@@ -641,6 +642,17 @@ pkgs.linkFarmFromDrvs "mods" (
       sha512 = "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967";
     };
 
+    # Missing modrinth mods that weren't in the csv
+    "CodxLib" = fetchurl {
+      url = "https://cdn.modrinth.com/data/6oyMM4yX/versions/MMcDASmX/codxlib-1.6.1-neoforge%2B1.21.1.jar";
+      sha512 = "11e1404f14eefd5483fcc17e681c619a1f5c7e45f11f2ea5bb53b672917511add06cfdf5ad97869769d3db3124a3fdc88e7883fa30bfe88304e56d75f2fabcbd";
+    };
+
+    "Linear Bearings Fix" = fetchurl {
+      url = "https://cdn.modrinth.com/data/xLxyRluH/versions/MQ6XuOMQ/linearbearingsfix-1.0.3.jar";
+      sha512 = "a468de73f1cd009cd7ad522e7c998d68ad2cdb397359e42e9872a172a1dbcbd0117c712d6ed7ed6fc94b6a9f5788e5cb9234b553f0f018269855844e1c2b00e9";
+    };
+
     # ==== Curseforce mods ====
     "Biomes O Plenty: Chipped" = fetchurl {
       name = "chips_o_plenty-1.0.1.jar";
@@ -675,7 +687,7 @@ pkgs.linkFarmFromDrvs "mods" (
     "Create: Shimmer" = fetchurl {
       name = "create-shimmer-1.3.1.jar";
       url = "https://www.curseforge.com/api/v1/mods/1289504/files/8640618/download";
-      sna256 = "147rsigr1anwjg24r78cln51hdn1pm1cr3dlwy16i6gavqfms850";
+      sha256 = "147rsigr1anwjg24r78cln51hdn1pm1cr3dlwy16i6gavqfms850";
     };
 
     "One To One Nether Travel" = fetchurl {
