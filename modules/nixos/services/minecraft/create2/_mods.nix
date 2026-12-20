@@ -608,9 +608,14 @@ pkgs.linkFarmFromDrvs "mods" (
       sha512 = "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50";
     };
 
+    # "Torchmaster" = fetchurl {
+    #   url = "https://cdn.modrinth.com/data/Tl8ESrhX/versions/1QmeQ2Zl/torchmaster-neoforge-1.21.1-21.0.1-alpha.jar";
+    #   sha512 = "c11d944e03d6df1137bb6f25ebc9009e9b98dde2289bcc0766c76130c5ef18d3d9cf6c0377c9091abdfab8c6ba16bc4c82eba95aec28a6091f04a8b4c06fb0ad";
+    # };
+
     "Torchmaster" = fetchurl {
-      url = "https://cdn.modrinth.com/data/Tl8ESrhX/versions/1QmeQ2Zl/torchmaster-neoforge-1.21.1-21.0.1-alpha.jar";
-      sha512 = "c11d944e03d6df1137bb6f25ebc9009e9b98dde2289bcc0766c76130c5ef18d3d9cf6c0377c9091abdfab8c6ba16bc4c82eba95aec28a6091f04a8b4c06fb0ad";
+      url = "https://cdn.modrinth.com/data/Tl8ESrhX/versions/JmlakQNo/torchmaster-neoforge-1.21.1-21.1.13.jar";
+      sha512 = "bfd009d48bef914c200b37395773372cec9bd2686eb8c726d2071d9799a13382f0c588c06caadfd5fce165eb9c34ddc38c91c890463e2dd9ae42b40b82feeeda";
     };
 
     "Trample No More" = fetchurl {
