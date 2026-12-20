@@ -11,10 +11,11 @@ pkgs.linkFarmFromDrvs "mods" (
       sha512 = "ee11cfd6f3616effd4dc2ec5c5cb3532e4f5155eb0684c07976ca11bfc673e7844b3834360d389db74e225cff4934f5ab0bb550f09adcfb39726e98ce889689c";
     };
 
-    "Alex's Delight" = fetchurl {
-      url = "https://cdn.modrinth.com/data/iY124w4e/versions/1wR7GVQk/amcdelight-1.0.1-neoforge%2B1.21.1.jar";
-      sha512 = "875dd0dd5c703128063e593e87ad3fd3191c428176f70ca8ebf31450661c1a1695bcc8f927e21afc41aa0976dbfec423dd71b4c9f625c591996449554e145614";
-    };
+    # Using curseforce instead
+    # "Alex's Delight" = fetchurl {
+    #   url = "https://cdn.modrinth.com/data/iY124w4e/versions/1wR7GVQk/amcdelight-1.0.1-neoforge%2B1.21.1.jar";
+    #   sha512 = "875dd0dd5c703128063e593e87ad3fd3191c428176f70ca8ebf31450661c1a1695bcc8f927e21afc41aa0976dbfec423dd71b4c9f625c591996449554e145614";
+    # };
 
     "Alex's Mobs (Unofficial Port)" = fetchurl {
       url = "https://cdn.modrinth.com/data/EmNhnNnt/versions/KSgki4uc/alexsmobs-1.22.17.jar";
@@ -718,6 +719,12 @@ pkgs.linkFarmFromDrvs "mods" (
       name = "underground_village-neoforge-3.1.2-1.21.1.jar";
       url = "https://www.curseforge.com/api/v1/mods/1123746/files/9838844/download";
       sha256 = "0r6gxp7lzg7mnh0gz2qr4w3bbg6i5piiy9a6aj3cvqw9l7a9i3vg";
+    };
+
+    "Alex's Delignt" = fetchurl {
+      name = "alexsdelight-1.6.jar";
+      url = "https://www.curseforge.com/api/v1/mods/556448/files/7612806/download";
+      sha256 = "1nsj61426b7f3i4k3xvywzdzpn798qxy9hqbrc8gk6wfmycakay2";
     };
   }
 )
