@@ -172,9 +172,14 @@ pkgs.linkFarmFromDrvs "mods" (
       sha512 = "405b7d581a967181c9de1289e0e6b2469b510e5a486cef5225f8b64cbdec37bd7786f9d598ef29b26587d5f7a390823708552bab6ab0163c7bae36a29d5e77fc";
     };
 
+    # "Create Aeronautics: Gadgets & Gizmos" = fetchurl {
+    #   url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/5qRPqMbp/gadgets-and-gizmos-bundled-2.2.3.jar";
+    #   sha512 = "ad3f7dd1aa430f01d0a35d4d0afd0241deb53e66140b582a92f30750e390ba97bd373c2af8c9fee66c821928d86daa0d2fb577e2f60b956aab17f8c761e2e412";
+    # };
+
     "Create Aeronautics: Gadgets & Gizmos" = fetchurl {
-      url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/5qRPqMbp/gadgets-and-gizmos-bundled-2.2.3.jar";
-      sha512 = "ad3f7dd1aa430f01d0a35d4d0afd0241deb53e66140b582a92f30750e390ba97bd373c2af8c9fee66c821928d86daa0d2fb577e2f60b956aab17f8c761e2e412";
+      url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/w3qG0M47/gadgets-and-gizmos-bundled-2.2.4.jar";
+      sha512 = "fea955b19d45bc977a8b75805dce31825475b6ea243e7eb15b51c7fdde4d60c348077f5378f3b9eb34de804bb2af3f038b4e24ad2f7b423101b5756cdb41b649";
     };
 
     "Create Aeronautics: Transmission & Linkage" = fetchurl {
@@ -217,9 +222,14 @@ pkgs.linkFarmFromDrvs "mods" (
       sha512 = "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3";
     };
 
+    # "Create Train Parts" = fetchurl {
+    #   url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/KSmAPzBl/create_train_parts-0.7.0-1.21.1-6.0.10-281.jar";
+    #   sha512 = "9284b4fbd94af348e390a20cc1723b218535961980440889be91c25986048761a425038e5d6979921152c655e585f77044c9a5d58c32847c0bb2d140420e146d";
+    # };
+
     "Create Train Parts" = fetchurl {
-      url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/KSmAPzBl/create_train_parts-0.7.0-1.21.1-6.0.10-281.jar";
-      sha512 = "9284b4fbd94af348e390a20cc1723b218535961980440889be91c25986048761a425038e5d6979921152c655e585f77044c9a5d58c32847c0bb2d140420e146d";
+      url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/NAN106Pt/create_train_parts-0.7.1-1.21.1-6.0.10-281.jar";
+      sha512 = "86b4d33f76aab9007b3aab6ba2a9825ac3e919d4a777bca1bb454c0be0380b73d9c45ffa2a52c12a7cc7aacc4785c202115743da2bd1eee9c0a3c81051d01d50";
     };
 
     "Create: Aero Cables" = fetchurl {
